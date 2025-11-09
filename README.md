@@ -1,0 +1,2 @@
+# wordlists-vn
+Vietnamese wordlists
